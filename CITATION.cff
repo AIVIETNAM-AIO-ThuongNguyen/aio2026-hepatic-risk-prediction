@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Hepatic Risk Outcome Prediction: native missing value routing and gated external augmentation"
+abstract: >-
+  Solution for the AIO 2026 hepatic risk outcome prediction competition.
+  Multi-class log loss on three cirrhosis outcomes. Gradient boosted trees
+  receive raw missing values instead of imputed ones, an external primary
+  biliary cholangitis cohort is admitted into training folds behind a
+  cross validated decision gate, and a high adversarial validation signal is
+  diagnosed as a numerical resolution artifact rather than covariate shift.
+authors:
+  - family-names: "Nguyen"
+    given-names: "Van Thuong"
+    affiliation: "Team AIO2026-MedPharmBioNexus-ThNg"
+version: "9.0"
+date-released: "2026-07-29"
+license: MIT
+keywords:
+  - cirrhosis
+  - multi-class log loss
+  - gradient boosting
+  - missing data
+  - adversarial validation
+  - probability calibration

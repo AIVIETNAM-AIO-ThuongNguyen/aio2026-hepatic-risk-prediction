@@ -1,0 +1,30 @@
+# Competition data is not redistributed. See docs/DATA.md
+data/
+*.csv
+!submissions/*.csv
+
+# Notebook and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Run outputs
+outputs/
+figs/*.png
+!figures/*.png
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optuna study artifacts
+*.db
+*.sqlite3
