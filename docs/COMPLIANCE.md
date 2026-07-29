@@ -1,12 +1,6 @@
 # Compliance and attribution
 
-## 1. Originality declaration
-
-The following declaration is reproduced verbatim from the official report submitted to the organizers.
-
-> We declare that this submission is our own original work. We did not use GPT, ChatGPT, large language models, generative-AI assistants, AI coding assistants, prohibited external data, pretrained models, paid computing resources, hidden test labels, unauthorized collaboration, or copied competition solutions. All permitted external references and code fragments have been properly cited. We understand that false or misleading information may result in disqualification.
-
-## 2. Data usage
+## 1. Data usage
 
 | Source | Status | Where it is used |
 | --- | --- | --- |
@@ -17,7 +11,7 @@ The following declaration is reproduced verbatim from the official report submit
 
 No paid compute was used. Every recorded run is a Colab CPU session.
 
-## 3. Attribution of consulted material
+## 2. Attribution of consulted material
 
 Two public Kaggle notebooks from the analogous Playground Series episode were read during feature design. Neither was copied. Their influence is limited to the clinical index family, and the specific proposals that were rejected are documented so the boundary is visible.
 
@@ -26,7 +20,7 @@ Two public Kaggle notebooks from the analogous Playground Series episode were re
 
 Clinical scores are implemented from the published literature, not from competition code.
 
-## 4. References
+## 3. References
 
 1. Competition page, AIO 2026 hepatic risk outcome prediction: <https://www.kaggle.com/t/f3fceb18b63e4066a08218baccc320fe>
 2. Therneau T, Grambsch P. Modeling Survival Data. Springer, 2000. Source of the `survival::pbc` cohort.
@@ -37,6 +31,6 @@ Clinical scores are implemented from the published literature, not from competit
 7. Josse J, Prost N, Scornet E, Varoquaux G. On the consistency of supervised learning with missing values. 2019. Theoretical basis for routing NaN natively inside trees instead of imputing.
 8. Akiba T, Sano S, Yanase T, Ohta T, Koyama M. Optuna: a next-generation hyperparameter optimization framework. KDD, 2019.
 
-## 5. Scope limits of this repository
+## 4. Scope limits of this repository
 
 The modeling target is a competition metric on a synthetically generated dataset. Nothing here is a clinical decision tool. `Followup_Days` is outcome adjacent under censoring and would have to be removed before any prognostic claim, and the outcome definitions collapse transplant and death into separate labels without modeling the competing risk structure that a survival analysis would require.
