@@ -113,7 +113,7 @@ Competition CSV files are deliberately absent. See `docs/DATA.md`.
 ## 6. Quick start
 
 ```bash
-git clone https://github.com/<your-account>/aio2026-hepatic-risk-prediction.git
+git clone https://github.com/AIVIETNAM-AIO-ThuongNguyen/aio2026-hepatic-risk-prediction.git
 cd aio2026-hepatic-risk-prediction
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -135,3 +135,24 @@ Place `aio26_train.csv`, `aio26_test.csv`, `aio26_sample-submission.csv`, and `p
 6. Original cohort: `survival::pbc`, 418 patients, Mayo Clinic trial. Export used: https://vincentarelbundock.github.io/Rdatasets/csv/survival/pbc.csv
 7. Public notebook consulted for clinical feature ideas: https://www.kaggle.com/code/omega11/medical-analysis-added-21-features-xgb
 8. Public notebook consulted for EDA structure: https://www.kaggle.com/code/yaaangzhou/pg-s3-e26-eda-modeling
+
+## 9. Citation & License
+
+If you use or refer to this repository, please cite it using the metadata in [`CITATION.cff`](CITATION.cff) or the following BibTeX entry:
+
+```bibtex
+@software{nguyen2026hepatic,
+  author  = {Nguyen, Van Thuong},
+  title   = {{Hepatic Risk Outcome Prediction: native missing value routing and gated external augmentation}},
+  version = {9.0},
+  year    = {2026},
+  month   = {jul},
+  url     = {https://github.com/AIVIETNAM-AIO-ThuongNguyen/aio2026-hepatic-risk-prediction}
+}
+```
+
+### License & Data Governance
+
+The code and documentation in this repository are released under the MIT License (see [`LICENSE`](LICENSE)).
+
+Note on data: this license covers the code and documentation in this repository only. The competition datasets are governed by the competition rules and are not redistributed here. The external PBC cohort retains the license of its original distribution.
